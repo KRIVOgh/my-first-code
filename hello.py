@@ -1,2 +1,0 @@
-word = "Привет)"
-print(word)
